@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header -->
+
+    <header>
+        <h1>Student Management System</h1>
+    </header>
+
+    <!-- Main Container -->
+
+    <div class="container">
+
+        <!-- Registration Form -->
+
+        <div class="form-box">
+
+            <h2>Registration Form</h2>
+
+            <form>
+
+                <label>Full Name</label>
+                <input type="text" placeholder="Enter your name">
+
+                <label>Email</label>
+                <input type="email" placeholder="Enter your email">
+
+                <label>Phone</label>
+                <input type="text" placeholder="Enter phone number">
+
+                <label>Course</label>
+
+                <select>
+                    <option>Select Course</option>
+                    <option>Web Design</option>
+                    <option>PHP</option>
+                    <option>Laravel</option>
+                    <option>Python</option>
+                    <option>React</option>
+                </select>
+
+                <label>Gender</label>
+
+                <div class="radio-group">
+
+                    <label>
+                        <input type="radio" name="gender">
+                        Male
+                    </label>
+
+                    <label>
+                        <input type="radio" name="gender">
+                        Female
+                    </label>
+
+                </div>
+
+                <label>Skills</label>
+
+                <div class="checkbox-group">
+
+                    <label>
+                        <input type="checkbox">
+                        HTML
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        CSS
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        JavaScript
+                    </label>
+
+                    <label>
+                        <input type="checkbox">
+                        PHP
+                    </label>
+
+                </div>
+
+                <label>Status</label>
+
+                <select>
+                    <option>Active</option>
+                    <option>Inactive</option>
+                </select>
+
+                <label>Address</label>
+
+                <textarea rows="4" placeholder="Enter address"></textarea>
+
+                <div class="btn-group">
+
+                    <button type="submit">Submit</button>
+
+                    <button type="reset">Reset</button>
+
+                </div>
+
+            </form>
+
+        </div>
+
+        <!-- Table Section -->
+
+        <div class="table-box">
+
+            <div class="table-header">
+
+                <h2>Student List</h2>
+
+                <div class="search-box">
+                    <input type="text" placeholder="Search...">
+                </div>
+
+                <div class="table-buttons">
+                    <button>Excel</button>
+                    <button>Print</button>
+                </div>
+
+            </div>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>ID</th>
+                        <th>Name</th>
+                        <th>Email</th>
+                        <th>Course</th>
+                        <th>Gender</th>
+                    </tr>
+
+                </thead>
+
+                <tbody>
+
+                    <tr>
+                        <td>01</td>
+                        <td>Rahim</td>
+                        <td>rahim@gmail.com</td>
+                        <td>Web Design</td>
+                        <td>Male</td>
+                    </tr>
+
+                    <tr>
+                        <td>02</td>
+                        <td>Karim</td>
+                        <td>karim@gmail.com</td>
+                        <td>PHP</td>
+                        <td>Male</td>
+                    </tr>
+
+                    <tr>
+                        <td>03</td>
+                        <td>Jannat</td>
+                        <td>jannat@gmail.com</td>
+                        <td>Python</td>
+                        <td>Female</td>
+                    </tr>
+
+                    <tr>
+                        <td>04</td>
+                        <td>Nusrat</td>
+                        <td>nusrat@gmail.com</td>
+                        <td>Laravel</td>
+                        <td>Female</td>
+                    </tr>
+
+                    <tr>
+                        <td>05</td>
+                        <td>Rifat</td>
+                        <td>rifat@gmail.com</td>
+                        <td>React</td>
+                        <td>Male</td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+    </div>
+
+    <!-- Footer -->
+
+    <footer>
+
+        <p>&copy; 2026 Student Management System</p>
+
+    </footer>
+
+</body>
+</html>
